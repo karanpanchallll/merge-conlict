@@ -1,2 +1,4 @@
-"Roses are red" 
-"Sugar is sweet" 
+Roses are red
+Violets are blue
+Sugar is sweet
+And so are you
